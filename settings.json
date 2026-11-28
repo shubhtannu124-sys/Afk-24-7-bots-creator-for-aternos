@@ -15,7 +15,7 @@
 
     {
       "name": "HardCraft",
-      "ip": "hardcraft.mcsh.io",
+      "ip": "hardcraft.mineserver.uno",
       "port": 25565,
       "version": "1.20.1",
       "auth": "offline",
